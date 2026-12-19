@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Network Route Optimization API
 
 A Django REST Framework service that stores a **directed, latency-weighted network of server
@@ -325,3 +326,7 @@ k-shortest paths, authentication and rate limiting, CI pipeline (`make check`), 
 `make bench` prints build and query timings for graphs of 1k / 10k / 50k nodes. Results depend on
 the machine and on how much of the graph is explored before the destination is settled
 (the algorithm stops early), so treat them as relative indicators, not scalability claims.
+=======
+# network-route-optimizer_leegality
+Python backend API for network route optimization for leegality using Dijkstra's algorithm 
+>>>>>>> cf0dbde0bed32dd749192019a6483cfd7b126ff5

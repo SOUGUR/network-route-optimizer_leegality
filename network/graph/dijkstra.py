@@ -49,10 +49,6 @@ def build_adjacency_list(
 
 def shortest_path(graph: AdjacencyList, source: str, destination: str) -> ShortestPathResult | None:
     """Return the minimum-latency path or ``None`` when ``destination`` is unreachable.
-
-    Time O((V + E) log V), space O(V + E). Nodes without outgoing edges need not be
-    keys of ``graph``. Raises ``InvalidWeightError`` if a relaxed edge has a
-    non-positive or non-finite weight (Dijkstra's precondition).
     """
     if source == destination:
         return ShortestPathResult(Decimal(0), (source,))

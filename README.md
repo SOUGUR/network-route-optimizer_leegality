@@ -255,7 +255,7 @@ python -m pytest tests/api -v
 python -m pytest tests/integration -v
 ```
 
-On macOS or Linux, activate the virtual environment and export `DATABASE_URL` before running `python -m pytest -v`:
+activate the virtual environment and export `DATABASE_URL` before running `python -m pytest -v`:
 
 ```bash
 source .venv/bin/activate
